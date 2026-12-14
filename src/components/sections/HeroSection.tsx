@@ -132,9 +132,6 @@ export function HeroSection() {
                 decoding="async"
                 fetchPriority="high"
                 className="block h-auto w-full object-contain"
-                style={{
-                  filter: 'drop-shadow(0 18px 26px rgba(17, 24, 28, 0.14))',
-                }}
               />
             </div>
 
@@ -160,9 +157,6 @@ export function HeroSection() {
                 decoding="async"
                 fetchPriority="high"
                 className="block h-auto w-full object-contain"
-                style={{
-                  filter: 'drop-shadow(0 18px 26px rgba(17, 24, 28, 0.22))',
-                }}
               />
             </div>
           </div>
