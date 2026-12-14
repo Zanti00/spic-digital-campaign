@@ -5,7 +5,6 @@ export const PREBUNK_SCENARIOS: PrebunkScenario[] = [
     id: 'recycled-interview-audio-swap',
     title: 'Two public figures deliver the exact same diabetes-cure testimonial',
     cueType: 'Recycled footage and cloned voiceover',
-    schematicVariant: 'voice-splice',
     claimQuote:
       '"I recovered from diabetes using this natural remedy. Tap the link below before this offer disappears."',
     sourceContext:
@@ -39,7 +38,6 @@ export const PREBUNK_SCENARIOS: PrebunkScenario[] = [
     id: 'authority-gospel-hijack',
     title: 'A medical school dean appears to say a 3-ingredient mix beats metformin',
     cueType: 'Institutional authority hijack and altered speech',
-    schematicVariant: 'authority-hijack',
     claimQuote:
       '"Stop relying on standard medication. This simple three-ingredient home blend lowers blood sugar more effectively than metformin."',
     sourceContext:
@@ -73,7 +71,6 @@ export const PREBUNK_SCENARIOS: PrebunkScenario[] = [
     id: 'lip-sync-redirect-funnel',
     title: 'Urgent miracle-cure hook with mouth drift and an unrelated landing page',
     cueType: 'Lip-sync mismatch and off-platform redirect trap',
-    schematicVariant: 'redirect-funnel',
     claimQuote:
       '"Doctors do not want you to see this clip. Click now to claim the last bottles of this guaranteed cure."',
     sourceContext:
@@ -106,7 +103,6 @@ export const PREBUNK_SCENARIOS: PrebunkScenario[] = [
     id: 'authentic-fda-advisory-control',
     title: 'Official public health advisory warns against an unregistered diabetes product',
     cueType: 'Authentic regulatory notice (verification control)',
-    schematicVariant: 'verified-advisory',
     claimQuote:
       '"FDA Advisory No. 2024-1491 warns the public against purchasing and using the unregistered drug product DiabetiCure Advanced Cure Premium Extra Strength."',
     sourceContext:

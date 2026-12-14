@@ -18,24 +18,24 @@ function CampaignShell() {
       style={{ backgroundColor: 'var(--bg-canvas)', color: 'var(--text-primary)' }}
     >
       <a
-        href="#challenge"
+        href="#verify"
         className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:px-4 focus:py-2 focus:font-semibold"
         style={{
           backgroundColor: 'var(--accent-primary)',
           color: '#ffffff',
         }}
       >
-        Skip to Prebunking Challenge
+        Skip to 3-Step Verification Toolkit
       </a>
 
       <Header theme={theme} onToggleTheme={toggleTheme} />
 
       <main className="w-full flex-1">
         <HeroSection />
-        <PrebunkChallenge />
         <VerificationToolkit />
         <CaseStudyBreakdown />
         <GovernanceWorkExplorer />
+        <PrebunkChallenge />
         <AdvocacyCardStudio />
       </main>
 

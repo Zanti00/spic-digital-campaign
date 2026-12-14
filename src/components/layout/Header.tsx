@@ -9,10 +9,10 @@ export interface HeaderProps {
 }
 
 const NAV_ITEMS = [
-  { href: '#challenge', label: 'Challenge' },
   { href: '#verify', label: 'Verify' },
   { href: '#cases', label: 'Cases' },
   { href: '#governance', label: 'Laws & Work' },
+  { href: '#challenge', label: 'Challenge' },
   { href: '#share', label: 'Share Cards' },
 ] as const;
 
