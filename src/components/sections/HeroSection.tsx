@@ -79,7 +79,7 @@ export function HeroSection() {
                   ? undefined
                   : {
                       transform:
-                        'translate3d(calc(var(--hero-progress, 0) * -22vw), calc(var(--hero-progress, 0) * -68px), 0) rotate(calc(var(--hero-progress, 0) * -9deg))',
+                        'translate3d(calc(var(--hero-progress, 0) * -112%), calc(var(--hero-progress, 0) * -68px), 0) rotate(calc(var(--hero-progress, 0) * -9deg))',
                       transformOrigin: 'left center',
                       willChange: 'transform',
                     }
@@ -104,7 +104,7 @@ export function HeroSection() {
                   ? undefined
                   : {
                       transform:
-                        'translate3d(calc(var(--hero-progress, 0) * 22vw), calc(var(--hero-progress, 0) * -68px), 0) rotate(calc(var(--hero-progress, 0) * 9deg))',
+                        'translate3d(calc(var(--hero-progress, 0) * 112%), calc(var(--hero-progress, 0) * -68px), 0) rotate(calc(var(--hero-progress, 0) * 9deg))',
                       transformOrigin: 'right center',
                       willChange: 'transform',
                     }
