@@ -1,9 +1,3 @@
-export type SchematicVariant =
-  | 'voice-splice'
-  | 'authority-hijack'
-  | 'redirect-funnel'
-  | 'verified-advisory';
-
 export interface PrebunkOption {
   id: string;
   label: string;
@@ -14,7 +8,6 @@ export interface PrebunkScenario {
   id: string;
   title: string;
   cueType: string;
-  schematicVariant: SchematicVariant;
   claimQuote: string;
   sourceContext: string;
   destinationPreview: string;
