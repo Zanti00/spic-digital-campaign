@@ -1,5 +1,4 @@
 import { useRef, type CSSProperties } from 'react';
-import { ArrowDown } from 'lucide-react';
 import {
   usePrefersReducedMotion,
   useStickyScrollProgress,
@@ -28,7 +27,7 @@ export function HeroSection() {
       <div
         ref={stageRef}
         style={stageStyle}
-        className="sticky top-0 flex min-h-[100dvh] w-full flex-col justify-between overflow-x-clip pt-[92px] pb-10 sm:pt-[108px] sm:pb-12"
+        className="sticky top-0 flex min-h-[100dvh] w-full flex-col justify-center gap-10 overflow-x-clip pt-[92px] pb-10 sm:gap-14 sm:pt-[108px] sm:pb-12"
       >
         {/* Subtle top architectural tint bleeding seamlessly to y=0 behind the borderless header */}
         <div
@@ -68,46 +67,8 @@ export function HeroSection() {
         {/* Full-bleed scroll-parting human & robotic hand choreography */}
         <div
           aria-hidden="true"
-          className="relative z-20 my-3 flex w-full items-center justify-center py-4 sm:my-4 sm:py-6"
+          className="relative z-20 flex w-full items-center justify-center py-4 sm:py-6"
         >
-          {/* Quiet verification horizon hairline and center checkpoint expanding as hands lift apart */}
-          <div className="pointer-events-none absolute inset-x-0 top-1/2 flex -translate-y-1/2 items-center justify-center">
-            <div
-              className="h-px w-full max-w-6xl bg-[var(--border-hairline)]"
-              style={
-                reducedMotion
-                  ? undefined
-                  : {
-                      opacity: 'calc(0.55 + var(--hero-progress, 0) * 0.45)',
-                    }
-              }
-            />
-          </div>
-
-          <div
-            className="pointer-events-none absolute top-1/2 left-1/2 z-10 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-[var(--accent-primary)] bg-[var(--bg-surface)] sm:h-14 sm:w-14"
-            style={
-              reducedMotion
-                ? undefined
-                : {
-                    opacity: 'var(--hero-progress, 0)',
-                    transform:
-                      'translate3d(-50%, -50%, 0) scale(calc(0.72 + var(--hero-progress, 0) * 0.28))',
-                    willChange: 'transform, opacity',
-                  }
-            }
-          >
-            <svg viewBox="0 0 24 24" fill="none" className="h-6 w-6 text-[var(--accent-primary)]">
-              <path
-                d="M5 12.5 L9.8 17.2 L19 7.8"
-                stroke="currentColor"
-                strokeWidth="2.2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-          </div>
-
           {/* Edge-to-edge opposing hands layer */}
           <div className="relative flex w-full items-center justify-between gap-4 sm:gap-10">
             {/* Left: human hand lifting up and left on scroll */}
@@ -159,34 +120,6 @@ export function HeroSection() {
                 className="block h-auto w-full object-contain"
               />
             </div>
-          </div>
-        </div>
-
-        {/* Supporting thesis + single primary CTA anchored cleanly above the fold */}
-        <div
-          className="relative z-10 mx-auto w-full max-w-3xl px-5 text-center sm:px-8"
-          style={
-            reducedMotion
-              ? undefined
-              : {
-                  transform: 'translate3d(0, calc(var(--hero-progress, 0) * -14px), 0)',
-                  willChange: 'transform',
-                }
-          }
-        >
-          <p className="text-body-scale mx-auto max-w-[52ch] text-[var(--text-muted)]">
-            Practice spotting AI deepfake diabetes ads, verify remedies on the Philippine FDA
-            portal, and share verified habits with family.
-          </p>
-
-          <div className="mt-6 sm:mt-7">
-            <a
-              href="#challenge"
-              className="transition-interactive inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-md bg-[var(--accent-primary)] px-6 py-3 text-body-scale font-semibold text-[var(--text-on-accent)] hover:bg-[var(--accent-primary-hover)] active:scale-[0.99]"
-            >
-              <span>Take the Prebunking Check</span>
-              <ArrowDown className="h-4 w-4 shrink-0" aria-hidden="true" />
-            </a>
           </div>
         </div>
       </div>
