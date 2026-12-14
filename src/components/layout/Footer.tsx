@@ -1,4 +1,3 @@
-import { ShieldCheck } from 'lucide-react';
 import { ExternalCitationLink } from '../ui/ExternalCitationLink';
 
 const GROUP_MEMBERS = [
@@ -23,13 +22,9 @@ export function Footer() {
           <div className="space-y-3 md:col-span-5">
             <a
               href="#top"
-              className="inline-flex min-h-[44px] items-center gap-2 font-bold tracking-tight text-[var(--text-primary)]"
+              className="inline-flex min-h-[44px] items-center font-bold tracking-tight text-[var(--text-primary)]"
               style={{ fontSize: '1.25rem' }}
             >
-              <ShieldCheck
-                className="h-5 w-5 shrink-0 text-[var(--accent-primary)]"
-                aria-hidden="true"
-              />
               <span>SuriAI</span>
             </a>
             <p className="text-body-scale max-w-[48ch] text-[var(--text-muted)]">

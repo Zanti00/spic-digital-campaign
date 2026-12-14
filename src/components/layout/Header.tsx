@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Menu, Moon, ShieldCheck, Sun, X } from 'lucide-react';
+import { Menu, Moon, Sun, X } from 'lucide-react';
 import type { Theme } from '../../hooks/useTheme';
 import { useScrollProgressBar } from '../../hooks/useScrollMotion';
 
@@ -112,13 +112,9 @@ export function Header({ theme, onToggleTheme }: HeaderProps) {
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-2.5 sm:px-8">
           <a
             href="#top"
-            className="transition-interactive inline-flex min-h-[44px] items-center gap-2 font-bold tracking-tight text-[var(--text-primary)] hover:text-[var(--accent-primary)]"
+            className="transition-interactive inline-flex min-h-[44px] items-center font-bold tracking-tight text-[var(--text-primary)] hover:text-[var(--accent-primary)]"
             style={{ fontSize: '1.25rem' }}
           >
-            <ShieldCheck
-              className="h-5 w-5 shrink-0 text-[var(--accent-primary)]"
-              aria-hidden="true"
-            />
             <span>SuriAI</span>
           </a>
 
