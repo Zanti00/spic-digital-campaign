@@ -98,9 +98,15 @@ export interface StakeholderRow {
 export type AdvocacyCardLang = 'en' | 'taglish';
 export type AdvocacyCardFormat = 'fb-4x5' | 'tiktok-9x16';
 export type AdvocacyAccentTone = 'teal' | 'alert' | 'verified' | 'caution';
+export type AdvocacyCardVariant =
+  | 'split-alert'
+  | 'step-blocks'
+  | 'clinical-registry'
+  | 'dark-civic';
 
 export interface AdvocacyCardLocalizedContent {
   headline: string;
+  bandLabel: string;
   points: string[];
   callToAction: string;
   footerSource: string;
@@ -112,5 +118,6 @@ export interface AdvocacyCardTemplate {
   id: string;
   label: string;
   accentTone: AdvocacyAccentTone;
+  layoutVariant: AdvocacyCardVariant;
   content: Record<AdvocacyCardLang, AdvocacyCardLocalizedContent>;
 }

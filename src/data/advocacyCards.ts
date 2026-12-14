@@ -5,9 +5,11 @@ export const ADVOCACY_CARDS: AdvocacyCardTemplate[] = [
     id: 'prebunk-red-flags',
     label: 'Spot Deepfake Health Scams',
     accentTone: 'alert',
+    layoutVariant: 'split-alert',
     content: {
       en: {
         headline: 'Spot fake health endorsements before you share',
+        bandLabel: 'Red flags in AI-dubbed health ads',
         points: [
           'Recycled interviews or reflections can be dubbed with cloned voices.',
           'Watch for mouth-movement drift and urgent "miracle cure" claims.',
@@ -21,6 +23,7 @@ export const ADVOCACY_CARDS: AdvocacyCardTemplate[] = [
       },
       taglish: {
         headline: 'Kilalanin ang pekeng AI health ad bago i-share',
+        bandLabel: 'Mga senyales ng AI-dubbed health scam',
         points: [
           'Puwedeng lagyan ng cloned voice ang lumang interview o reflection video.',
           'Bantayan ang hindi tugmang buka ng bibig at pangakong "miracle cure".',
@@ -38,9 +41,11 @@ export const ADVOCACY_CARDS: AdvocacyCardTemplate[] = [
     id: 'three-step-habit',
     label: 'The 3-Step Verification Habit',
     accentTone: 'teal',
+    layoutVariant: 'step-blocks',
     content: {
       en: {
         headline: 'Three steps before trusting any online health ad',
+        bandLabel: 'Click, Check, and Confirm routine',
         points: [
           '1. Check the speaker on official verified channels or VERA Files.',
           '2. Click, Check, and Confirm product CPR or LTO on verification.fda.gov.ph.',
@@ -54,6 +59,7 @@ export const ADVOCACY_CARDS: AdvocacyCardTemplate[] = [
       },
       taglish: {
         headline: 'Tatlong hakbang bago magtiwala sa health ad online',
+        bandLabel: 'Araw-araw na verification habit',
         points: [
           '1. I-check ang speaker sa official verified page o sa VERA Files.',
           '2. Mag-Click, Check, and Confirm ng CPR o LTO sa verification.fda.gov.ph.',
@@ -71,9 +77,11 @@ export const ADVOCACY_CARDS: AdvocacyCardTemplate[] = [
     id: 'fda-click-check-confirm',
     label: 'FDA Click, Check, and Confirm',
     accentTone: 'verified',
+    layoutVariant: 'clinical-registry',
     content: {
       en: {
         headline: 'Check FDA registration before buying any remedy',
+        bandLabel: 'Search official CPR / LTO records',
         points: [
           'Under RA 9711, health products need a valid Certificate of Product Registration.',
           'FDA Advisory No. 2024-1491 warned against unregistered diabetes products sold online.',
@@ -87,6 +95,7 @@ export const ADVOCACY_CARDS: AdvocacyCardTemplate[] = [
       },
       taglish: {
         headline: 'I-check sa FDA bago bumili ng anumang gamot online',
+        bandLabel: 'Hanapin ang opisyal na CPR / LTO',
         points: [
           'Sa ilalim ng RA 9711, kailangan ng Certificate of Product Registration (CPR).',
           'Nagbabala ang FDA Advisory No. 2024-1491 laban sa unregistered diabetes product.',
@@ -104,9 +113,11 @@ export const ADVOCACY_CARDS: AdvocacyCardTemplate[] = [
     id: 'digital-likeness-consent',
     label: 'Your Voice and Face Need Consent',
     accentTone: 'caution',
+    layoutVariant: 'dark-civic',
     content: {
       en: {
         headline: 'AI likeness cloning violates consent and accountability',
+        bandLabel: 'Digital likeness & privacy rights',
         points: [
           'NPC (Aug 2026) clarified AI likeness use counts as personal data processing under RA 10173.',
           'Pending 20th Congress bills (SB 2620, SB 758, HB 11815) push for consent and 24-hour takedowns.',
@@ -120,6 +131,7 @@ export const ADVOCACY_CARDS: AdvocacyCardTemplate[] = [
       },
       taglish: {
         headline: 'Kailangan ng pahintulot bago gamitin ang mukha at boses sa AI',
+        bandLabel: 'Karapatan sa boses, mukha, at privacy',
         points: [
           'Nilinaw ng NPC (Aug 2026) na saklaw ng RA 10173 ang paggamit ng AI likeness.',
           'Isinusulong sa 20th Congress (SB 2620, SB 758, HB 11815) ang consent at 24-hour takedown.',

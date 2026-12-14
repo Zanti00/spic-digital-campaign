@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { ADVOCACY_CARDS } from '../data/advocacyCards';
 import {
   buildCardFilename,
+  CARD_VARIANT_THEMES,
   formatShareCaption,
   getCardDimensions,
   parsePointMarker,
@@ -119,5 +120,16 @@ describe('parsePointMarker', () => {
       stepNumber: null,
       text: 'Recycled interviews can be dubbed.',
     });
+  });
+});
+
+describe('CARD_VARIANT_THEMES', () => {
+  it('assigns a distinct layout variant and theme entry to each advocacy card', () => {
+    const variants = ADVOCACY_CARDS.map((card) => card.layoutVariant);
+    expect(new Set(variants).size).toBe(ADVOCACY_CARDS.length);
+    for (const variant of variants) {
+      expect(CARD_VARIANT_THEMES[variant]).toBeDefined();
+      expect(CARD_VARIANT_THEMES[variant].headerBg).toMatch(/^#[0-9A-Fa-f]{6}$/);
+    }
   });
 });
